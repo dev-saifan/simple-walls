@@ -22,6 +22,7 @@ A minimal collection of vector (`.svg`) and 4K (`3840x2160` `.png`) desktop wall
 ├── svg/
 │   ├── wall1.svg
 │   └── wall2.svg
+└── LICENSE.md
 └── README.md
 ```
 
